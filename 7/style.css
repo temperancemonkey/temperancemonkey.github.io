@@ -1,0 +1,21 @@
+body{
+    display: flex;
+    flex-wrap: wrap;
+
+    user-select: none;
+    height: 700vh;
+}
+
+div{
+
+    width: 200px;
+    height: 200px;
+
+}
+
+
+#scrollBox{
+    position: fixed;
+    top: 0;
+    left: 0;
+}

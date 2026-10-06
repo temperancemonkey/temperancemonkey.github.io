@@ -212,19 +212,19 @@
 
 // CHANGE BACKGROUND ON CLICK
 
-// const background = document.body;
+const background = document.body;
 
-// function changeBackgroundColor () {
-//     document.body.style.backgroundColor = 'hotpink';
-// }
+function changeBackgroundColor () {
+    document.body.style.backgroundColor = 'hotpink';
+}
 
-// document.addEventListener('click', changeBackgroundColor)
+document.addEventListener('click', changeBackgroundColor)
 
 
-// const colors = ['pink', 'yellow', 'blue', 'grey', 'brown', 'aqua'];
+const colors = ['pink', 'yellow', 'blue', 'grey', 'brown', 'aqua'];
 
-// for (let i = 0; i < colors.length; i++ ) {
-//     setTimeout( function (){
-//         document.body.style.backgroundColor = colors[i];
-//     }, i * 1000);
-// }
+for (let i = 0; i < colors.length; i++ ) {
+    setTimeout( function (){
+        document.body.style.backgroundColor = colors[i];
+    }, i * 1000);
+}
