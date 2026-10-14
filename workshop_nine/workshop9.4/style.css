@@ -1,0 +1,12 @@
+body{
+    margin: 0;
+    height: 100vh;
+    /* when working with cursor important to set height */
+    overflow: hidden;
+}
+
+#button{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}

@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+#pad{
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: 100px;
+    border: 1px solid black;
+}
