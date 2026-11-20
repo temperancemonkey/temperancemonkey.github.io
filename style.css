@@ -15,8 +15,6 @@ body{
 
 }
 
-
-
 body.dark{
     background-color: rgb(233, 233, 233);
     color: rgb(255, 7, 160);
@@ -53,6 +51,7 @@ body.dark .header:hover{
 
     width: 30%;
     aspect-ratio: 1 / 1;
+    /* border-radius: 50%; */
     border: black solid 2px;
 
     filter: url(#distort);

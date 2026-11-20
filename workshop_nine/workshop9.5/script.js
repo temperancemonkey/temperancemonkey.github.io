@@ -9,13 +9,13 @@ pad.addEventListener('mousedown', function() {
 
 });
 
-document.addEventListener('mouseup', function() {
+pad.addEventListener('mouseup', function() {
     
     isDrawing = false;
 
 });
 
-document.addEventListener('mousemove', function(event) {
+pad.addEventListener('mousemove', function(event) {
 
     if (!isDrawing) return;
 

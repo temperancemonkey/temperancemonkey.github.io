@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport of London</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body >
+
+
+
+
+    <div class="info">
+        <div class="title" id="header">Transport of London</div>
+        <div class="title" id="time"></div>
+        <div class="title">Line</div>
+        <div class="title">Status</div>
+        <div class="title">Reason</div>
+        <div class="title">Last Updated</div>
+    </div>
+
+
+
+
+
+<div id="lines"></div>
+
+<template id="line-template">
+<div class="container">
+    <div class="name"></div>
+    <div class="statusSeverityDescription"></div>
+    <div class="reason"></div>
+    <div class="created">
+    </div>
+</div>
+</template>
+
+
+
+
+
+
+    <script src="script.js" ></script>
+</body>
+</html>
