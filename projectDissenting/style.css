@@ -1,0 +1,105 @@
+body{
+    display: flex;
+    margin: 0;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.info{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;               
+    margin: 40px;
+    font-size: 2vw;
+    box-sizing: border-box;
+    text-decoration: underline;
+    z-index: 1;
+
+    color: red;
+}
+
+.info p{
+    rotate: -8deg;
+}
+
+.index{
+    grid-column: 3;
+    text-align: right;
+    cursor: grab;
+}
+
+.index:hover{
+    color: red;
+    text-decoration: underline red;
+}
+
+.i{
+    grid-column: 4;
+    text-align: right;
+}
+
+#intro{
+    position: relative;
+    width: 70%;
+    font-size: 2vw;
+}
+
+.footnotes{
+    display: grid;
+    position: fixed;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+    color: red;
+    font-size: 2vw;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+
+    pointer-events: none;
+}
+
+.footnotes div{
+    visibility: hidden;
+}
+
+.footnotes div.active{
+    visibility: visible;
+}
+
+
+.superscript{
+    color: red;
+    cursor: help;
+}
+
+.superscript:hover{
+    font-style: italic;
+}
+
+#preview{
+    display: none;
+    position: fixed;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    max-width: 40vw;
+    max-height: 70vh;
+    width: auto;
+    height: auto;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.bodycopy{
+    width: 40%;
+    height: auto;
+    font-size: 2vw;
+    cursor: default;
+}
+
