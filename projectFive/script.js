@@ -2,23 +2,48 @@ const screenWidth = window.innerWidth;
 const screenHeight = window.innerHeight;
 
 const engine = Matter.Engine.create();
+engine.gravity.y = 0;
 
 const elements = document.querySelectorAll('.box');
 
-const items = [...elements].map((el) => {
+const mouse = Matter.Mouse.create(document.body);
+const mouseConstraint = Matter.MouseConstraint.create(engine, {mouse: mouse});
+
+const r = elements [0].getBoundingClientRect().width / 2;
+
+const spots = [];
+for (let row = 0; row < 5; row++ ) {
+    for (let i = 0; i <= row; i++) {
+        spots.push({
+            x: 800 + row * r * Math.sqrt(3),
+            y: 400 + (i - row / 2) * r * 2
+        });
+    }
+}
+
+spots.push({ x: 300, y: 400 });
+
+const items = [...elements].map((el, i) => {
+
+    // const { width, height } = el.getBoundingClientRect();
+
+    // const body = Matter.Bodies.rectangle(
+    //     Math.random() * (screenWidth - width) + width / 2,
+    //     100,
+    //     width,
+    //     height,
+    //     {
+    //         restitution: 0.6,
+    //         angle: Math.PI / 4
+    //     }
+    // );
+
 
     const { width, height } = el.getBoundingClientRect();
 
-    const body = Matter.Bodies.rectangle(
-        Math.random() * (screenWidth - width) + width / 2,
-        100,
-        width,
-        height,
-        {
-            restitution: 0.6,
-            angle: Math.PI / 4
-        }
-    );
+    const body = Matter.Bodies.circle(spots[i].x, spots[i].y, width / 2, {
+        restitution: 0.9
+    });
 
     return { el, body, width, height };  
 
@@ -31,10 +56,6 @@ const walls = [
     Matter.Bodies.rectangle(screenWidth + 50, screenHeight / 2, 100, screenHeight,{isStatic: true}), 
 ];
 
-
-
-const mouse = Matter.Mouse.create(document.body);
-const mouseConstraint = Matter.MouseConstraint.create(engine, {mouse: mouse});
 
 Matter.Composite.add(engine.world, items.map((i) => i.body));
 Matter.Composite.add(engine.world, [mouseConstraint, ...walls]);
@@ -66,7 +87,7 @@ Matter.Events.on(engine, 'collisionStart', function(event) {
             bodyA.velocity.x - bodyB.velocity.x,
             bodyA.velocity.y - bodyB.velocity.y
         );
-        if (speed < 50) continue;
+        if (speed < 20) continue;
 
         sound.cloneNode().play().catch(() => {});
     }
