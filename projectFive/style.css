@@ -4,6 +4,7 @@ body{
     overflow-wrap: break-word;
     user-select: none;
     cursor: grab;
+    /* background-image: url("backgroundimage.jpg"); */
 }
 
 .box{
