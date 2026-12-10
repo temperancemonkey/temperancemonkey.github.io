@@ -31,6 +31,8 @@ const walls = [
     Matter.Bodies.rectangle(screenWidth + 50, screenHeight / 2, 100, screenHeight,{isStatic: true}), 
 ];
 
+
+
 const mouse = Matter.Mouse.create(document.body);
 const mouseConstraint = Matter.MouseConstraint.create(engine, {mouse: mouse});
 
